@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://04ugu2n5rx10"
-path="res://.godot/imported/pink_box_effects.png-16eae6285ed9e796e055596631cb5a91.ctex"
+path="res://.godot/imported/pink_box_effects.png-e52c9fba1c1c8387a78ccc3591c59fc3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://bosses/ch_06_boss_battles/sprites/pink_box_effects.png"
-dest_files=["res://.godot/imported/pink_box_effects.png-16eae6285ed9e796e055596631cb5a91.ctex"]
+source_file="res://bosses/nega_pink_boss_hero/sprites/pink_box_effects.png"
+dest_files=["res://.godot/imported/pink_box_effects.png-e52c9fba1c1c8387a78ccc3591c59fc3.ctex"]
 
 [params]
 
