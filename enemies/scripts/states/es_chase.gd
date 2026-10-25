@@ -13,6 +13,7 @@ func exit() -> void:
 	pass
 
 func physics_update( _delta : float ) -> void:
-	var dir : float = sign( blackboard.target.global_position.x - enemy.global_position.x )
-	enemy.change_direction(dir)
-	enemy.velocity.x = chase_speed * dir
+	if blackboard.target:
+		var dir : float = sign( blackboard.target.global_position.x - enemy.global_position.x )
+		enemy.change_direction(dir)
+		enemy.velocity.x = chase_speed * dir

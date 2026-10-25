@@ -10,5 +10,5 @@ func _ready() -> void:
 	player.death.connect( _on_player_death )
 	
 func _on_player_death() -> void:
-	print("Player dead")
+	#print("Player dead")
 	queue_free()
